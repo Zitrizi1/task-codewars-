@@ -1,0 +1,29 @@
+function duplicateCount(text){
+ let  mas = []
+let res = []
+
+for (let i = 0 ; i < text.length;i++){
+   for (let j = i + 1 ; j < text.length; j++){
+    if (text[i].toLowerCase() == text[j].toLowerCase()){
+        mas.push(text[i])
+        break
+       
+    }
+   
+   }
+}
+
+for (let q = 0 ; q < mas.length ; q++ ){
+    let fal = false;
+    for (let r = 0 ; r < q; r++ ){
+        if ( mas[r].toLowerCase() == mas[q].toLowerCase()){
+             let fa = true;
+             res.push(fa)
+            break
+            
+            
+        }
+    }
+}
+return mas.length - res.length
+}
